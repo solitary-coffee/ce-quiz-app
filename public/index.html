@@ -1797,10 +1797,11 @@ html[data-theme="dark"] .latex-backslash-note{background:#172554;color:#dbeafe;b
 <link rel="stylesheet" href="/assets/header-stability.css?v=20260904" media="all">
 <style id="ce-explain-mobile">
 /* 国試版：スマホでは解説表を縦に並べる（番号・選択肢・判定の行の下に解説） */
-.combo-note-table .item-ok td:nth-child(3){color:#15803d;font-weight:700;white-space:nowrap}
-.combo-note-table .item-ng td:nth-child(3){color:#b91c1c;font-weight:700;white-space:nowrap}
-html[data-theme="dark"] .combo-note-table .item-ok td:nth-child(3){color:#4ade80}
-html[data-theme="dark"] .combo-note-table .item-ng td:nth-child(3){color:#f87171}
+.combo-note-table td:nth-child(3){white-space:nowrap}.combo-note-table .item-verdict{display:block;font-weight:700}.combo-note-table .item-in-answer{display:block;font-size:12px;margin-top:2px}
+.combo-note-table .item-ok .item-verdict{color:#15803d}
+.combo-note-table .item-ng .item-verdict{color:#b91c1c}
+html[data-theme="dark"] .combo-note-table .item-ok .item-verdict{color:#4ade80}
+html[data-theme="dark"] .combo-note-table .item-ng .item-verdict{color:#f87171}
 @media (max-width:600px){
 html body .explain-table{display:block;overflow:visible}
 html body .explain-table thead{display:none}
@@ -3332,8 +3333,9 @@ function comboItemsHtml(q,opts={}){
 }
 function hasItemNotes(q){return isComboQuestion(q)&&Array.isArray(q.itemNotes)&&q.itemNotes.length===q.items.length&&q.itemNotes.every(n=>n&&typeof n.note==='string'&&n.note);}
 function itemNotesTableHtml(q){
- const rows=q.items.map((it,i)=>{const n=q.itemNotes[i]||{};const ok=n.ok===true;
-  return `<tr class="combo-note-row ${ok?'item-ok':'item-ng'}"><th>${escapeHtml(it.label)}</th><td class="math-content">${mathTextHtml(it.text)}</td><td>${ok?'○ 正しい':'× 誤り'}</td><td class="math-content">${mathTextHtml(String(n.note).replace(/^(正しい|誤り)。/,''))}</td></tr>`;}).join('');
+ const inAns=new Set(q.allCorrect?[]:(q.correct||[]).flatMap(n=>q.choiceCombos[Number(n)-1]||[]));
+ const rows=q.items.map((it,i)=>{const n=q.itemNotes[i]||{};const ok=n.ok===true;const m=String(n.note).match(/^([^。]{1,14})。/);const verdict=m?m[1]:(ok?'正しい':'誤り');const body=m?String(n.note).slice(m[0].length):String(n.note);
+  return `<tr class="combo-note-row ${ok?'item-ok':'item-ng'}"><th>${escapeHtml(it.label)}</th><td class="math-content">${mathTextHtml(it.text)}</td><td><span class="item-verdict">${ok?'○':'×'} ${escapeHtml(verdict)}</span>${inAns.has(it.label)?'<span class="item-in-answer">✅ 正答に含む</span>':''}</td><td class="math-content">${mathTextHtml(body)}</td></tr>`;}).join('');
  return `<table class="explain-table combo-note-table"><thead><tr><th>記号</th><th>記述</th><th>判定</th><th>解説</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 function stemWithItemsHtml(q){return mathTextHtml(q?.stem||'')+comboItemsHtml(q,{compact:true});}
