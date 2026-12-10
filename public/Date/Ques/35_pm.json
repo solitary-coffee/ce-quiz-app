@@ -1,0 +1,3599 @@
+{
+ "schemaVersion": "ce-national-quiz-part-v1",
+ "examId": "35",
+ "title": "第35回",
+ "subtitle": "臨床工学技士国家試験",
+ "part": "pm",
+ "partLabel": "午後",
+ "questionCount": 90,
+ "questions": [
+  {
+   "id": "pm01",
+   "part": "pm",
+   "number": 1,
+   "page": 2,
+   "stem": "集団検診における検査の陰性・陽性の区分を表に示す。特異度はどれか。",
+   "choices": [
+    "a/（a + b）",
+    "b/（a + b）",
+    "c/（c + d）",
+    "d/（c + d）",
+    "d/（b + d）"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p02.jpg",
+   "correct": [
+    1
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm02",
+   "part": "pm",
+   "number": 2,
+   "page": 2,
+   "stem": "「感染症の予防及び感染症の患者に対する医療に関する法律」において「新型インフルエンザ等感染症」に分類されるのはどれか。",
+   "choices": [
+    "結核",
+    "麻しん",
+    "エボラ出血熱",
+    "腸管出血性大腸菌感染症",
+    "新型コロナウイルス感染症"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm03",
+   "part": "pm",
+   "number": 3,
+   "page": 2,
+   "stem": "アミノ酸をリボソームに運搬するのはどれか。",
+   "choices": [
+    "DNA",
+    "tRNA",
+    "rRNA",
+    "mRNA",
+    "miRNA"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p02.jpg",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm04",
+   "part": "pm",
+   "number": 4,
+   "page": 3,
+   "stem": "ある薬物の細胞膜を介した移動がFick の拡散法則に従うとき、最も影響の小さいパラメータはどれか。",
+   "choices": [
+    "膜厚",
+    "膜面積",
+    "薬剤の膜透過性",
+    "膜を介した浸透圧差",
+    "膜を介した薬剤の濃度差"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm05",
+   "part": "pm",
+   "number": 5,
+   "page": 3,
+   "stem": "創傷治癒の過程で最も遅く起きる事象はどれか。",
+   "choices": [
+    "血栓形成",
+    "マクロファージの動員",
+    "瘢痕形成",
+    "線維芽細胞の増殖",
+    "肉芽組織の形成"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm06",
+   "part": "pm",
+   "number": 6,
+   "page": 3,
+   "stem": "正しいのはどれか。",
+   "choices": [
+    "嚥下するとき、喉頭蓋は開く。",
+    "右肺は2 葉からなる。",
+    "吸気時に横隔膜は弛緩する。",
+    "胸膜は臓側胸膜と壁側胸膜からなる。",
+    "主気管支の分岐角度は右より左の方が小さい。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm07",
+   "part": "pm",
+   "number": 7,
+   "page": 4,
+   "stem": "心周期について正しいのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "Ⅰ音と共に収縮期が始まる。"
+    },
+    {
+     "label": "b",
+     "text": "拡張期は収縮期より長い。"
+    },
+    {
+     "label": "c",
+     "text": "QRS 波と共にⅡ音が聴取される。"
+    },
+    {
+     "label": "d",
+     "text": "拡張期には左心房圧は左心室圧より低い。"
+    },
+    {
+     "label": "e",
+     "text": "拡張期には大動脈圧は左心室圧より高い。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm08",
+   "part": "pm",
+   "number": 8,
+   "page": 4,
+   "stem": "インスリンについて正しいのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "1 型糖尿病では分泌が低下する。"
+    },
+    {
+     "label": "b",
+     "text": "膵島α 細胞から分泌される。"
+    },
+    {
+     "label": "c",
+     "text": "肝臓で脂肪分解を促進する。"
+    },
+    {
+     "label": "d",
+     "text": "筋細胞で糖の取り込みを促進する。"
+    },
+    {
+     "label": "e",
+     "text": "肥満ではインスリン感受性が低下する。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm09",
+   "part": "pm",
+   "number": 9,
+   "page": 4,
+   "stem": "皮膚の構造と機能について正しいのはどれか。",
+   "choices": [
+    "表皮に血管が存在している。",
+    "表皮に感覚神経が分布している。",
+    "ケラチンは紫外線による細胞傷害を抑制している。",
+    "赤外線を浴びるとビタミンD 前駆体が活性化する。",
+    "水溶性物質は皮膚をほとんど透過しない。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm10",
+   "part": "pm",
+   "number": 10,
+   "page": 5,
+   "stem": "体内のエネルギー源にならないのはどれか。",
+   "choices": [
+    "ブドウ糖",
+    "脂肪酸",
+    "コレステロール",
+    "アミノ酸",
+    "ケトン体"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm11",
+   "part": "pm",
+   "number": 11,
+   "page": 5,
+   "stem": "滲出性の腹水貯留を来す疾患はどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "うっ血性心不全"
+    },
+    {
+     "label": "b",
+     "text": "肝硬変"
+    },
+    {
+     "label": "c",
+     "text": "卵巣癌"
+    },
+    {
+     "label": "d",
+     "text": "急性膵炎"
+    },
+    {
+     "label": "e",
+     "text": "ネフローゼ症候群"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm12",
+   "part": "pm",
+   "number": 12,
+   "page": 5,
+   "stem": "全身麻酔手術の術前スクリーニング検査として適切なのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "胸部X 線検査"
+    },
+    {
+     "label": "b",
+     "text": "呼吸機能検査"
+    },
+    {
+     "label": "c",
+     "text": "ホルター心電図検査"
+    },
+    {
+     "label": "d",
+     "text": "脳波検査"
+    },
+    {
+     "label": "e",
+     "text": "ABO 血液型検査"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm13",
+   "part": "pm",
+   "number": 13,
+   "page": 6,
+   "stem": "熱傷について誤っているのはどれか。",
+   "choices": [
+    "Ⅰ度熱傷は瘢痕を残さず治癒する。",
+    "Ⅰ度熱傷は水疱形成が特徴である。",
+    "熱傷性ショックは循環血液量減少性ショックである。",
+    "Ⅲ度の熱傷創は植皮による創閉鎖を行う。",
+    "Ⅲ度熱傷で生じた壊死創に対してはデブリードマンを行う。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm14",
+   "part": "pm",
+   "number": 14,
+   "page": 6,
+   "stem": "自然気胸について正しいのはどれか。",
+   "choices": [
+    "女性に多い。",
+    "聴診所見では健側の呼吸音が減弱する。",
+    "胸部CT 所見ではブラが確認される。",
+    "陽圧換気中は発生しない。",
+    "緊張性気胸は自然軽快する。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm15",
+   "part": "pm",
+   "number": 15,
+   "page": 6,
+   "stem": "心筋梗塞の急性期合併症はどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "僧帽弁乳頭筋断裂"
+    },
+    {
+     "label": "b",
+     "text": "心房中隔穿孔"
+    },
+    {
+     "label": "c",
+     "text": "WPW 症候群"
+    },
+    {
+     "label": "d",
+     "text": "完全房室ブロック"
+    },
+    {
+     "label": "e",
+     "text": "心破裂"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm16",
+   "part": "pm",
+   "number": 16,
+   "page": 7,
+   "stem": "低血糖症状はどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "動悸"
+    },
+    {
+     "label": "b",
+     "text": "手指振戦"
+    },
+    {
+     "label": "c",
+     "text": "下痢"
+    },
+    {
+     "label": "d",
+     "text": "多尿"
+    },
+    {
+     "label": "e",
+     "text": "顔面蒼白"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm17",
+   "part": "pm",
+   "number": 17,
+   "page": 7,
+   "stem": "グラム陰性菌はどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    1
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "緑膿菌"
+    },
+    {
+     "label": "b",
+     "text": "肺炎桿菌"
+    },
+    {
+     "label": "c",
+     "text": "破傷風菌"
+    },
+    {
+     "label": "d",
+     "text": "ジフテリア菌"
+    },
+    {
+     "label": "e",
+     "text": "黄色ブドウ球菌"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm18",
+   "part": "pm",
+   "number": 18,
+   "page": 7,
+   "stem": "慢性腎臓病（CKD）の重症度分類に用いられるのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "血圧"
+    },
+    {
+     "label": "b",
+     "text": "年齢"
+    },
+    {
+     "label": "c",
+     "text": "尿タンパク定量"
+    },
+    {
+     "label": "d",
+     "text": "eGFR"
+    },
+    {
+     "label": "e",
+     "text": "血中尿素窒素値"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm19",
+   "part": "pm",
+   "number": 19,
+   "page": 8,
+   "stem": "虫垂炎について正しいのはどれか。",
+   "choices": [
+    "突然の下痢で発症する。",
+    "McBurney 点は左下腹部の圧痛点のことである。",
+    "腹部超音波検査が診断に有用である。",
+    "血中アンモニア濃度の上昇が特徴である。",
+    "血球成分除去療法の適応疾患である。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm20",
+   "part": "pm",
+   "number": 20,
+   "page": 8,
+   "stem": "鉄欠乏性貧血の所見で正しいのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "血清フェリチン低値"
+    },
+    {
+     "label": "b",
+     "text": "血清間接ビリルビン高値"
+    },
+    {
+     "label": "c",
+     "text": "血清エリスロポエチン低値"
+    },
+    {
+     "label": "d",
+     "text": "平均赤血球容積（MCV）低値"
+    },
+    {
+     "label": "e",
+     "text": "血清総鉄結合能（TIBC）高値"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm21",
+   "part": "pm",
+   "number": 21,
+   "page": 8,
+   "stem": "分節麻酔が可能な麻酔法はどれか。",
+   "choices": [
+    "吸入麻酔",
+    "表面麻酔",
+    "静脈麻酔",
+    "浸潤麻酔",
+    "硬膜外麻酔"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm22",
+   "part": "pm",
+   "number": 22,
+   "page": 9,
+   "stem": "脳死判定基準に含まれるのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "深昏睡"
+    },
+    {
+     "label": "b",
+     "text": "脳波徐波化"
+    },
+    {
+     "label": "c",
+     "text": "左右瞳孔不同"
+    },
+    {
+     "label": "d",
+     "text": "脳幹反射消失"
+    },
+    {
+     "label": "e",
+     "text": "自発呼吸消失"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm23",
+   "part": "pm",
+   "number": 23,
+   "page": 9,
+   "stem": "急性呼吸促迫症候群（ARDS）の診断に必要な情報はどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "PaO2"
+    },
+    {
+     "label": "b",
+     "text": "PaCO2"
+    },
+    {
+     "label": "c",
+     "text": "中心静脈圧"
+    },
+    {
+     "label": "d",
+     "text": "吸入酸素分画（FIO2）"
+    },
+    {
+     "label": "e",
+     "text": "胸部X 線画像"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm24",
+   "part": "pm",
+   "number": 24,
+   "page": 9,
+   "stem": "スパイロメトリーで測定できる項目はどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "全肺気量"
+    },
+    {
+     "label": "b",
+     "text": "最大吸気量"
+    },
+    {
+     "label": "c",
+     "text": "予備呼気量"
+    },
+    {
+     "label": "d",
+     "text": "1 秒率"
+    },
+    {
+     "label": "e",
+     "text": "機能的残気量"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm25",
+   "part": "pm",
+   "number": 25,
+   "page": 10,
+   "stem": "臓器移植医療において実施されていない臓器はどれか。",
+   "choices": [
+    "心臓",
+    "肺",
+    "膵臓",
+    "腎臓",
+    "大腸"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm26",
+   "part": "pm",
+   "number": 26,
+   "page": 10,
+   "stem": "信号処理の方法と目的との組合せで正しいのはどれか。",
+   "choices": [
+    "微分演算 ― 高周波成分の除去",
+    "移動平均 ― 周波数スペクトルの解析",
+    "自己相関関数 ― 周期的信号の抽出",
+    "フーリエ変換 ― エイリアシングの除去",
+    "ウェーブレット変換 ― SN 比の改善"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm27",
+   "part": "pm",
+   "number": 27,
+   "page": 10,
+   "stem": "脳磁計について誤っているのはどれか。",
+   "choices": [
+    "ホール素子が用いられる。",
+    "センサの冷却に液化ヘリウムが用いられる。",
+    "SQUID が用いられる。",
+    "電流ダイポールの位置が推定できる。",
+    "磁気シールド室が必要である。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    1
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm28",
+   "part": "pm",
+   "number": 28,
+   "page": 11,
+   "stem": "観血式血圧測定で、実際よりも最高血圧が低く、最低血圧が高く表示される原因となるのはどれか。",
+   "choices": [
+    "トランスデューサの位置が右心房よりも高い。",
+    "加圧バッグの内圧が標準よりも高い。",
+    "血液凝固によってカテーテル内腔が狭窄する。",
+    "ゼロ点調整が不良である。",
+    "導管系が共振する。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm29",
+   "part": "pm",
+   "number": 29,
+   "page": 11,
+   "stem": "差圧方式の呼吸計測装置はどれか。",
+   "choices": [
+    "ベネディクトロス型スパイロメータ",
+    "フライシュ型ニューモタコグラフ",
+    "熱線式流量計",
+    "超音波流量計",
+    "タービン型流量計"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm30",
+   "part": "pm",
+   "number": 30,
+   "page": 11,
+   "stem": "家庭用電子体温計について正しいのはどれか。",
+   "choices": [
+    "深部体温の計測に適している。",
+    "婦人用は一般用よりも精度が高い。",
+    "温度センサにCdSe を用いる。",
+    "予測式より実測式の方が測定時間が短い。",
+    "ヒータを内蔵している。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm31",
+   "part": "pm",
+   "number": 31,
+   "page": 12,
+   "stem": "X 線画像計測について正しいのはどれか。",
+   "choices": [
+    "CT 値は骨のX 線吸収係数を基準に算出される。",
+    "X 線CT のスライス厚は50 μm 程度である。",
+    "X 線CT の空間分解能は5 mm 程度である。",
+    "時間差分法は造影剤投与前後の画像を差分している。",
+    "ヨード系造影剤はX 線吸収量が小さい。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm32",
+   "part": "pm",
+   "number": 32,
+   "page": 12,
+   "stem": "ラジオアイソトープを用いた画像撮影について誤っているのはどれか。",
+   "choices": [
+    "X 線CT に比べて空間分解能が低い。",
+    "SPECT は心筋の血流を観察できる。",
+    "FDG-PET はがん診断に有用である。",
+    "SPECT は中性子線を検出する。",
+    "PET は陽電子放出核種を用いる。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm33",
+   "part": "pm",
+   "number": 33,
+   "page": 12,
+   "stem": "使用エネルギーと治療法との組合せで正しいのはどれか。",
+   "choices": [
+    "熱 ― PTCA",
+    "電磁波 ― VAD",
+    "粒子線 ― ESWL",
+    "電流 ― ICD",
+    "超音波 ― CHDF"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm34",
+   "part": "pm",
+   "number": 34,
+   "page": 13,
+   "stem": "電気メスについて正しいのはどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "対極板の接触面積は10 cm² 前後である。"
+    },
+    {
+     "label": "b",
+     "text": "ゲルパッド型は静電結合である。"
+    },
+    {
+     "label": "c",
+     "text": "導電結合型対極板は、静電結合型よりも接触インピーダンスが高い。"
+    },
+    {
+     "label": "d",
+     "text": "高周波漏れ電流の測定には200 Ω の無誘導抵抗を使用する。"
+    },
+    {
+     "label": "e",
+     "text": "アクティブ電極と生体接触部のインピーダンスは400 Ω 前後である。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm35",
+   "part": "pm",
+   "number": 35,
+   "page": 13,
+   "stem": "RF カテーテルアブレーションについて正しいのはどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "徐脈性不整脈の治療に用いる。"
+    },
+    {
+     "label": "b",
+     "text": "X 線透視装置は不要である。"
+    },
+    {
+     "label": "c",
+     "text": "カテーテル電極先端は300℃以上になる。"
+    },
+    {
+     "label": "d",
+     "text": "カテーテル電極から高周波電流を流す。"
+    },
+    {
+     "label": "e",
+     "text": "ペースメーカの誤作動を起こす。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm36",
+   "part": "pm",
+   "number": 36,
+   "page": 13,
+   "stem": "ESWL による結石破砕時に損傷の危険がある組織はどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    1
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "肺"
+    },
+    {
+     "label": "b",
+     "text": "腸"
+    },
+    {
+     "label": "c",
+     "text": "肝臓"
+    },
+    {
+     "label": "d",
+     "text": "腎臓"
+    },
+    {
+     "label": "e",
+     "text": "筋肉"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm37",
+   "part": "pm",
+   "number": 37,
+   "page": 14,
+   "stem": "誤っている組合せはどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "光線力学的治療 ― 半導体レーザ"
+    },
+    {
+     "label": "b",
+     "text": "角膜形成術 ― ArF エキシマレーザ"
+    },
+    {
+     "label": "c",
+     "text": "網膜光凝固 ― CO2 レーザ"
+    },
+    {
+     "label": "d",
+     "text": "内視鏡的癌治療 ― Ar レーザ"
+    },
+    {
+     "label": "e",
+     "text": "尿路結石破砕 ― Ho：YAG レーザ"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm38",
+   "part": "pm",
+   "number": 38,
+   "page": 14,
+   "stem": "内視鏡外科手術について正しいのはどれか。",
+   "choices": [
+    "気腹には窒素を使用する。",
+    "気腹により静脈還流量は減少する。",
+    "気腹中の電気メス使用は困難である。",
+    "腹腔内圧は手動で維持する。",
+    "下肢深部静脈血栓症対策は不要である。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm39",
+   "part": "pm",
+   "number": 39,
+   "page": 14,
+   "stem": "医療機器とその有害事象との組合せで適切でないのはどれか。",
+   "choices": [
+    "マイクロ波加温装置 ― キャビテーション",
+    "熱希釈式心拍出量計 ― 不整脈",
+    "経皮的酸素分圧モニタ ― 水疱",
+    "電気メス ― 熱傷",
+    "レーザメス ― 眼傷害"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    1
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm40",
+   "part": "pm",
+   "number": 40,
+   "page": 15,
+   "stem": "ME 機器の単一故障状態でないのはどれか。",
+   "choices": [
+    "絶縁のいずれか1 つの短絡",
+    "沿面距離または空間距離のいずれか1 つの短絡",
+    "保護接地線の断線",
+    "電源導線のいずれか1 本の断線",
+    "強化絶縁の短絡"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm41",
+   "part": "pm",
+   "number": 41,
+   "page": 15,
+   "stem": "定格電流15 A の医用コンセントの保持力［N］として適切なのはどれか。",
+   "choices": [
+    "1",
+    "5",
+    "10",
+    "50",
+    "75"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm42",
+   "part": "pm",
+   "number": 42,
+   "page": 15,
+   "stem": "定格電圧100 V、消費電力500 W のME 機器の保護接地線抵抗を測定するときにJIS T 0601-1 で規定されている測定電流値［A］はどれか。",
+   "choices": [
+    "10",
+    "15",
+    "20",
+    "25",
+    "30"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm43",
+   "part": "pm",
+   "number": 43,
+   "page": 16,
+   "stem": "酸素流量2 L/min で10 時間投与したいとき酸素ボンベの内圧は少なくとも何MPa 必要か。\nただし、容器の内容量は40 L とする。",
+   "choices": [
+    "1",
+    "3",
+    "5",
+    "7",
+    "10"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm44",
+   "part": "pm",
+   "number": 44,
+   "page": 16,
+   "stem": "ある機器の信頼度を調査したところ、20 回のうち19 回使用できた。同時に使用するもう1 台の機器は10 回のうち8 回使用できた。この2 台を同時に使用できる確率はどれか。",
+   "choices": [
+    "0.99",
+    "0.95",
+    "0.88",
+    "0.80",
+    "0.76"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm45",
+   "part": "pm",
+   "number": 45,
+   "page": 16,
+   "stem": "医療機関における医療機器安全管理責任者の配置を義務づけている法律はどれか。",
+   "choices": [
+    "医薬品医療機器等法",
+    "労働安全衛生法",
+    "臨床工学技士法",
+    "製造物責任法",
+    "医療法"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm46",
+   "part": "pm",
+   "number": 46,
+   "page": 17,
+   "stem": "+1 C、-1 C の点電荷の間に働く引力は、電荷間の距離が $2\\times10^{-2}$ m のとき、$1\\times10^{-2}$ m の場合に比べて何倍となるか。",
+   "choices": [
+    "2",
+    "1",
+    "$\\frac{1}{2}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{8}$"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm47",
+   "part": "pm",
+   "number": 47,
+   "page": 18,
+   "stem": "糸に円形磁石を取り付けて振り子を作り、その振り子の支点の真下に円形コイルを水平に置いた。磁石の上面はN 極、下面はS 極であり、磁石の直径はコイルの直径と同程度とする。振り子2 往復分のコイルの端子電圧波形はどれか。",
+   "choices": [
+    "図の1",
+    "図の2",
+    "図の3",
+    "図の4",
+    "図の5"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p18.jpg",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm48",
+   "part": "pm",
+   "number": 48,
+   "page": 19,
+   "stem": "巻数20 回のコイルを貫く磁束が3 秒間に0.5 Wb から2.0 Wb まで一定の割合で変化した。コイルに発生する電圧［V］はどれか。",
+   "choices": [
+    "5",
+    "10",
+    "40",
+    "75",
+    "90"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm49",
+   "part": "pm",
+   "number": 49,
+   "page": 19,
+   "stem": "図は内部抵抗r、起電力9.0 V の電池に、48 Ω の負荷抵抗を接続した回路である。抵抗の端子間電圧が8.0 V のとき、内部抵抗r［Ω］はどれか。",
+   "choices": [
+    "1.0",
+    "2.0",
+    "3.5",
+    "5.0",
+    "6.0"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p19.jpg",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm50",
+   "part": "pm",
+   "number": 50,
+   "page": 19,
+   "stem": "図の回路でab 間の正弦波交流電力（有効電力）を求める式として正しいのはどれか。",
+   "choices": [
+    "（電圧の振幅値）×（電流の振幅値）",
+    "（電圧の実効値）×（電流の実効値）",
+    "（電圧の振幅値）×（電流の振幅値）×（力率）",
+    "（電圧の実効値）×（電流の実効値）×（力率）",
+    "（電圧の実効値）×（電流の実効値）×（無効率）"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p19.jpg",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm51",
+   "part": "pm",
+   "number": 51,
+   "page": 20,
+   "stem": "正しいのはどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "理想ダイオードの順方向抵抗は無限大である。"
+    },
+    {
+     "label": "b",
+     "text": "バイポーラトランジスタは電圧制御素子である。"
+    },
+    {
+     "label": "c",
+     "text": "ピエゾ効果が大きい半導体は磁気センサに利用される。"
+    },
+    {
+     "label": "d",
+     "text": "FET のn チャネルの多数キャリアは電子である。"
+    },
+    {
+     "label": "e",
+     "text": "CMOS 回路はバイポーラトランジスタ回路よりも消費電力が少ない。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm52",
+   "part": "pm",
+   "number": 52,
+   "page": 21,
+   "stem": "図1 の波形を図2 の回路のv i に加えたときのv o はどれか。",
+   "choices": [
+    "図の1",
+    "図の2",
+    "図の3",
+    "図の4",
+    "図の5"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p21.jpg",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm53",
+   "part": "pm",
+   "number": 53,
+   "page": 22,
+   "stem": "図の回路について誤っているのはどれか。\nただし、A は理想演算増幅器とする。",
+   "choices": [
+    "$R_i$ と$R_f$ が等しいとき、増幅度の絶対値は1 である。",
+    "$R_i$ に流れる電流と$R_f$ に流れる電流の大きさは等しい。",
+    "$V_i$ と$V_o$ の極性は反対である。",
+    "p 点の電位は0 V である。",
+    "入力インピーダンスは無限大である。"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p22.jpg",
+   "correct": [
+    5
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm54",
+   "part": "pm",
+   "number": 54,
+   "page": 22,
+   "stem": "同相利得が-20 dB、同相除去比（CMRR）が100 dB の差動増幅器の差動利得［dB］はどれか。",
+   "choices": [
+    "60",
+    "70",
+    "80",
+    "90",
+    "100"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm55",
+   "part": "pm",
+   "number": 55,
+   "page": 23,
+   "stem": "図の論理回路を論理式で表したのはどれか。",
+   "choices": [
+    "$F=A\\cdot B$",
+    "$F=A+B$",
+    "$F=\\overline{A}\\cdot \\overline{B}$",
+    "$F=\\overline{A}+\\overline{B}$",
+    "$F=\\overline{A+B}$"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p23.jpg",
+   "correct": [
+    1
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm56",
+   "part": "pm",
+   "number": 56,
+   "page": 23,
+   "stem": "信号波の振幅に応じてパルス波の幅（デューティ比）を変化させる変調方式はどれか。",
+   "choices": [
+    "PAM",
+    "PWM",
+    "PPM",
+    "PCM",
+    "PFM"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm57",
+   "part": "pm",
+   "number": 57,
+   "page": 23,
+   "stem": "1 ピクセルが赤、緑、青の各色256 階調で構成されている縦1024 ピクセル、横1024 ピクセルのカラー画像1 枚のデータ量［MByte］はどれか。\nただし、画像以外のデータは無視し、圧縮符号化は行わないものとする。",
+   "choices": [
+    "1",
+    "3",
+    "24",
+    "256",
+    "768"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p23.jpg",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm58",
+   "part": "pm",
+   "number": 58,
+   "page": 24,
+   "stem": "図は入力値の平均を求めるフローチャートである。（ａ）、（ｂ）に入る組合せはどれか。",
+   "choices": [
+    "（ａ）n ← n + x　（ｂ）s ← s + 1",
+    "（ａ）n ← n + n　（ｂ）s ← s + n",
+    "（ａ）n ← n + 1 （ｂ）s ← s + x",
+    "（ａ）n ← n + s （ｂ）s ← x + 1",
+    "（ａ）n ← n + x　（ｂ）s ← s + s"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p24.jpg",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm59",
+   "part": "pm",
+   "number": 59,
+   "page": 24,
+   "stem": "クライアントサーバシステムについて誤っているのはどれか。",
+   "choices": [
+    "サービスを提供する側をサーバという。",
+    "サーバの障害はシステム全体に影響する。",
+    "クライアントの増加はサーバの負荷を軽減させる。",
+    "Web ブラウザはクライアントソフトである。",
+    "電子メールの配送はメールサーバが行う。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm60",
+   "part": "pm",
+   "number": 60,
+   "page": 24,
+   "stem": "施設内でUSB メモリを使用する際のリスクに該当しないのはどれか。",
+   "choices": [
+    "紛失",
+    "情報の不正持ち出し",
+    "故障による情報消失",
+    "不正ソフトウェアの持ち込み",
+    "フィッシングによる情報漏洩"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p24.jpg",
+   "correct": [
+    5
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm61",
+   "part": "pm",
+   "number": 61,
+   "page": 25,
+   "stem": "バイオメトリクス認証はどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "指紋で認証する。"
+    },
+    {
+     "label": "b",
+     "text": "ワンタイムパスワードで認証する。"
+    },
+    {
+     "label": "c",
+     "text": "画面に表示された9 点の一部を一筆書きで結ぶ。"
+    },
+    {
+     "label": "d",
+     "text": "「秘密の質問」に答える。"
+    },
+    {
+     "label": "e",
+     "text": "虹彩パターンで認証する。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm62",
+   "part": "pm",
+   "number": 62,
+   "page": 25,
+   "stem": "図のシステム関数（Y/X）はどれか。",
+   "choices": [
+    "$2s$",
+    "$\\frac{1}{2s}$",
+    "$\\frac{1}{1+2s}$",
+    "$\\frac{1}{1+s}$",
+    "$\\frac{2}{2+s}$"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p25.jpg",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm63",
+   "part": "pm",
+   "number": 63,
+   "page": 25,
+   "stem": "高流量鼻カニューレ酸素療法について誤っているのはどれか。",
+   "choices": [
+    "最大10 L/min の吸気流量を供給できる。",
+    "ブレンダ型では高圧空気と酸素を混合して高濃度酸素を供給する。",
+    "ベンチュリー型では医療ガス設備酸素のみで高濃度酸素を供給する。",
+    "通常は専用の鼻カニューレを用いる。",
+    "呼気終末陽圧（PEEP）効果が得られる。"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p25.jpg",
+   "correct": [
+    1
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm64",
+   "part": "pm",
+   "number": 64,
+   "page": 26,
+   "stem": "動脈血液ガスについて正しいのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "ベースエクセス（BE）は酸塩基平衡の目安となる。"
+    },
+    {
+     "label": "b",
+     "text": "pH の基準値は7.00 である。"
+    },
+    {
+     "label": "c",
+     "text": "HCO3- の基準値は20 ± 2 mEq/L である。"
+    },
+    {
+     "label": "d",
+     "text": "CO2 分圧の基準値は35～45 mmHg である。"
+    },
+    {
+     "label": "e",
+     "text": "酸素分圧の基準値は年齢により異なる。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm65",
+   "part": "pm",
+   "number": 65,
+   "page": 26,
+   "stem": "加温加湿器と人工鼻に関して正しいのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "人工鼻では死腔が減少する。"
+    },
+    {
+     "label": "b",
+     "text": "加温加湿器と人工鼻の併用により十分な加湿が可能となる。"
+    },
+    {
+     "label": "c",
+     "text": "人工鼻の方が気道粘膜熱傷のリスクが少ない。"
+    },
+    {
+     "label": "d",
+     "text": "気道分泌の多い患者では加温加湿器を選択する。"
+    },
+    {
+     "label": "e",
+     "text": "ヒータワイヤを持たない加温加湿器では回路内に結露を生じやすい。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm66",
+   "part": "pm",
+   "number": 66,
+   "page": 26,
+   "stem": "COPD 患者の在宅NPPV について正しいのはどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "日中はNPPV で、夜間は酸素吸入療法を用いることが多い。"
+    },
+    {
+     "label": "b",
+     "text": "TPPV に比べて患者への侵襲は大きい。"
+    },
+    {
+     "label": "c",
+     "text": "換気補助による呼吸筋の負担を軽減できる。"
+    },
+    {
+     "label": "d",
+     "text": "TPPV よりも使用頻度が高くなっている。"
+    },
+    {
+     "label": "e",
+     "text": "排痰の多い症例でも安全に使用できる。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm67",
+   "part": "pm",
+   "number": 67,
+   "page": 27,
+   "stem": "高気圧酸素治療装置で正しいのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "第1 種治療装置は単室構造に限定される。"
+    },
+    {
+     "label": "b",
+     "text": "第1 種治療装置は酸素加圧式に限定される。"
+    },
+    {
+     "label": "c",
+     "text": "定期点検は2 年に1 回が義務づけられている。"
+    },
+    {
+     "label": "d",
+     "text": "定期点検では安全弁の分解点検を要する。"
+    },
+    {
+     "label": "e",
+     "text": "日常点検での使用前点検では通話装置の動作を確認する。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm68",
+   "part": "pm",
+   "number": 68,
+   "page": 27,
+   "stem": "拍動型ポンプはどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "大動脈バルーンポンプ"
+    },
+    {
+     "label": "b",
+     "text": "軸流ポンプ"
+    },
+    {
+     "label": "c",
+     "text": "ローラポンプ"
+    },
+    {
+     "label": "d",
+     "text": "遠心ポンプ"
+    },
+    {
+     "label": "e",
+     "text": "空気圧駆動式補助人工心臓"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm69",
+   "part": "pm",
+   "number": 69,
+   "page": 27,
+   "stem": "人工心肺を用いた体外循環中に用いる血液濃縮器について正しいのはどれか。",
+   "choices": [
+    "メインの人工心肺回路と別の並列回路を必要とする。",
+    "除水量の第一の規定因子は装置を通過する血液流量である。",
+    "血清カリウム濃度の低下効果は透析装置と同等である。",
+    "遠心力を用いて血球成分と血漿成分を分離する装置である。",
+    "水分のみでなくアルブミンなどの血漿タンパクも除去される。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    1
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm70",
+   "part": "pm",
+   "number": 70,
+   "page": 28,
+   "stem": "体外循環における血液希釈の利点はどれか。",
+   "choices": [
+    "溶血の軽減",
+    "血液粘性の増加",
+    "酸素運搬能の増加",
+    "膠質浸透圧の上昇",
+    "代謝性アルカローシスの軽減"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    1
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm71",
+   "part": "pm",
+   "number": 71,
+   "page": 28,
+   "stem": "人工心肺を用いた体外循環における患者側へのヘパリンの初期投与量はどれか。",
+   "choices": [
+    "5000 単位",
+    "1.0～1.5 mg/kg",
+    "5.0～6.0 mg/kg",
+    "200～300 単位/kg",
+    "400～500 単位/kg"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm72",
+   "part": "pm",
+   "number": 72,
+   "page": 28,
+   "stem": "人工心肺を用いた体外循環中の事象と対処法について誤っているのはどれか。",
+   "choices": [
+    "溶血が顕著な場合にはポンプチューブの圧閉度を調整する。",
+    "代謝性アルカローシス時には炭酸水素ナトリウムを投与する。",
+    "ヘマトクリット値の低下時には水分バランスをチェックする。",
+    "ACT が延長しないときにはヘパリンを追加する。",
+    "脱血不良時には脱血カニューレの挿入部位をチェックする。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm73",
+   "part": "pm",
+   "number": 73,
+   "page": 29,
+   "stem": "ECMO について正しいのはどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "ACT を400 秒以上に保つ。"
+    },
+    {
+     "label": "b",
+     "text": "V-V バイパスのみである。"
+    },
+    {
+     "label": "c",
+     "text": "新生児にも使用される。"
+    },
+    {
+     "label": "d",
+     "text": "全身麻酔を必要としない。"
+    },
+    {
+     "label": "e",
+     "text": "ローラポンプを用いることが多い。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm74",
+   "part": "pm",
+   "number": 74,
+   "page": 29,
+   "stem": "清浄化した透析液を置換補充液として利用する治療はどれか。",
+   "choices": [
+    "血液透析",
+    "血液濾過",
+    "オンライン血液透析濾過",
+    "持続的血液透析濾過",
+    "持続的腹膜透析"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm75",
+   "part": "pm",
+   "number": 75,
+   "page": 29,
+   "stem": "市販されている血液透析用の透析液中の溶質濃度で正しいのはどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    1
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "ブドウ糖濃度　100 mg/dL"
+    },
+    {
+     "label": "b",
+     "text": "重炭酸イオン濃度　25 mEq/L"
+    },
+    {
+     "label": "c",
+     "text": "カリウムイオン濃度　2 mEq/L"
+    },
+    {
+     "label": "d",
+     "text": "マグネシウムイオン濃度　0 mEq/L"
+    },
+    {
+     "label": "e",
+     "text": "ナトリウムイオン濃度　154 mEq/L"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm76",
+   "part": "pm",
+   "number": 76,
+   "page": 30,
+   "stem": "標準体重60 kg の無尿の血液透析患者の食事療法で正しいのはどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "食塩　15 g/日"
+    },
+    {
+     "label": "b",
+     "text": "リン　800 mg/日"
+    },
+    {
+     "label": "c",
+     "text": "タンパク質　70 g/日"
+    },
+    {
+     "label": "d",
+     "text": "カリウム　4000 mg/日"
+    },
+    {
+     "label": "e",
+     "text": "エネルギー　1000 kcal/日"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm77",
+   "part": "pm",
+   "number": 77,
+   "page": 30,
+   "stem": "透析量を表す尿素の治療指標はどれか。",
+   "choices": [
+    "除去率",
+    "Kt/V",
+    "週平均濃度（TAC）",
+    "タンパク異化率（PCR）",
+    "除去量"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm78",
+   "part": "pm",
+   "number": 78,
+   "page": 30,
+   "stem": "個人用透析装置に組込まれていないのはどれか。",
+   "choices": [
+    "電導度計",
+    "気泡検出器",
+    "透析液温計",
+    "除水制御装置",
+    "透析液浸透圧計"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm79",
+   "part": "pm",
+   "number": 79,
+   "page": 31,
+   "stem": "患者血液をカラムに直接灌流する治療はどれか。",
+   "choices": [
+    "a b c",
+    "a b e",
+    "a d e",
+    "b c d",
+    "c d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    2,
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "multipleAccepted": true,
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "石油ピッチ系活性炭を用いた薬物吸着"
+    },
+    {
+     "label": "b",
+     "text": "ポリミキシンB を用いたエンドトキシン吸着"
+    },
+    {
+     "label": "c",
+     "text": "トリプトファンを用いた抗アセチルコリンレセプタ抗体吸着"
+    },
+    {
+     "label": "d",
+     "text": "デキストラン硫酸を用いたLDL 吸着"
+    },
+    {
+     "label": "e",
+     "text": "酢酸セルロースビーズを用いた顆粒球除去"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b",
+     "c"
+    ],
+    [
+     "a",
+     "b",
+     "e"
+    ],
+    [
+     "a",
+     "d",
+     "e"
+    ],
+    [
+     "b",
+     "c",
+     "d"
+    ],
+    [
+     "c",
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm80",
+   "part": "pm",
+   "number": 80,
+   "page": 31,
+   "stem": "等速円運動をしている物体がある。質量を0.5 倍、角速度を2 倍、回転半径を0.5 倍としたとき、向心力の大きさは何倍になるか。",
+   "choices": [
+    "0.25",
+    "0.5",
+    "1",
+    "2",
+    "4"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm81",
+   "part": "pm",
+   "number": 81,
+   "page": 32,
+   "stem": "図はある材料の応力-ひずみ線図である。E 点で除負荷したときの永久ひずみを表すのはどれか。",
+   "choices": [
+    "OA",
+    "AB",
+    "BC",
+    "OB",
+    "OC"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p32.jpg",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm82",
+   "part": "pm",
+   "number": 82,
+   "page": 32,
+   "stem": "図のように太さの違うU 字形の器に水を入れ、その水を閉じ込めるようにA とB の2 つのピストンをつける。A に力を加えてB に載せた物体を持ち上げるとき、必要となる最小限の力の大きさF［N］に最も近いのはどれか。\nただし、ピストンの質量や摩擦抵抗は無視できるものとする。",
+   "choices": [
+    "2.5",
+    "10",
+    "25",
+    "100",
+    "400"
+   ],
+   "hasFigure": true,
+   "image": "Date/img/35/35_pm_p32.jpg",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm83",
+   "part": "pm",
+   "number": 83,
+   "page": 33,
+   "stem": "1000 Hz の静止音源に観測者が接近したとき、聞こえる音の振動数が1060 Hz であった。観測者の速度［m/s］に最も近いのはどれか。\nただし、音速は340 m/s とする。",
+   "choices": [
+    "10",
+    "15",
+    "20",
+    "25",
+    "30"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm84",
+   "part": "pm",
+   "number": 84,
+   "page": 33,
+   "stem": "放射について誤っているのはどれか。",
+   "choices": [
+    "真空中でも放射により熱が伝わる。",
+    "水中でも放射により熱が伝わる。",
+    "0℃の物体からも放射により周囲に熱が伝わる。",
+    "37℃の物体からは主に紫外線が放射される。",
+    "物体の絶対温度の4 乗に比例したエネルギーが放射される。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm85",
+   "part": "pm",
+   "number": 85,
+   "page": 33,
+   "stem": "正しいのはどれか。",
+   "choices": [
+    "a b",
+    "a e",
+    "b c",
+    "c d",
+    "d e"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    5
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1",
+   "format": "combo",
+   "items": [
+    {
+     "label": "a",
+     "text": "ポアソン比は「縦ひずみ/横ひずみ」である。"
+    },
+    {
+     "label": "b",
+     "text": "摩擦係数の単位はm/s である。"
+    },
+    {
+     "label": "c",
+     "text": "せん断ひずみとせん断応力は等しい。"
+    },
+    {
+     "label": "d",
+     "text": "骨のヤング率は筋肉より大きい。"
+    },
+    {
+     "label": "e",
+     "text": "粘性率の単位はPa・s である。"
+    }
+   ],
+   "choiceCombos": [
+    [
+     "a",
+     "b"
+    ],
+    [
+     "a",
+     "e"
+    ],
+    [
+     "b",
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     "e"
+    ]
+   ]
+  },
+  {
+   "id": "pm86",
+   "part": "pm",
+   "number": 86,
+   "page": 34,
+   "stem": "放射線感受性の最も高い組織はどれか。",
+   "choices": [
+    "骨髄",
+    "神経",
+    "血管",
+    "心筋",
+    "脂肪"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    1
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm87",
+   "part": "pm",
+   "number": 87,
+   "page": 34,
+   "stem": "生体の光特性について正しいのはどれか。",
+   "choices": [
+    "UVA はUVC よりDNA の損傷を引き起こしやすい。",
+    "遠赤外光の生体作用は電離作用である。",
+    "水は赤外光より可視光の吸収が大きい。",
+    "メラニンは可視光より紫外線の吸収が大きい。",
+    "デオキシヘモグロビンは可視光より近赤外光の吸収が大きい。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm88",
+   "part": "pm",
+   "number": 88,
+   "page": 34,
+   "stem": "医療機器の安全性試験として含まれていないのはどれか。",
+   "choices": [
+    "接触面積による分類",
+    "接触期間による分類",
+    "溶出物試験",
+    "物性試験",
+    "生物学的試験"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    1
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm89",
+   "part": "pm",
+   "number": 89,
+   "page": 35,
+   "stem": "生体内における材料の劣化に影響しないのはどれか。",
+   "choices": [
+    "活性酸素",
+    "水の存在",
+    "材料の化学組成",
+    "フィブリノーゲンの存在",
+    "酵素反応"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    4
+   ],
+   "negative": true,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  },
+  {
+   "id": "pm90",
+   "part": "pm",
+   "number": 90,
+   "page": 35,
+   "stem": "シリコーン（silicone）について正しいのはどれか。",
+   "choices": [
+    "親水性である。",
+    "セラミックスである。",
+    "Si-O 結合からなる。",
+    "透析膜に使われる。",
+    "可塑性である。"
+   ],
+   "hasFigure": false,
+   "image": "",
+   "correct": [
+    3
+   ],
+   "negative": false,
+   "range": "",
+   "tip": "",
+   "choiceNotes": [],
+   "explanationPending": true,
+   "explanationMode": "choice-notes-definition-v1"
+  }
+ ],
+ "sourceNote": "公益財団法人医療機器センター公開の過去問題PDF・厚生労働省の正答番号から作成"
+}

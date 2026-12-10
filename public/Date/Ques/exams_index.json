@@ -1,6 +1,6 @@
 {
   "schemaVersion": "ce-national-quiz-index-v1",
-  "updatedAt": "2026-06-24",
+  "updatedAt": "2026-12-10",
   "exams": [
     {
       "id": "39",
@@ -30,6 +30,26 @@
       "parts": {
         "am": "Date/Ques/37_am.json",
         "pm": "Date/Ques/37_pm.json"
+      }
+    },
+    {
+      "id": "36",
+      "title": "第36回",
+      "subtitle": "臨床工学技士国家試験",
+      "questionCount": 90,
+      "parts": {
+        "am": "Date/Ques/36_am.json",
+        "pm": "Date/Ques/36_pm.json"
+      }
+    },
+    {
+      "id": "35",
+      "title": "第35回",
+      "subtitle": "臨床工学技士国家試験",
+      "questionCount": 90,
+      "parts": {
+        "am": "Date/Ques/35_am.json",
+        "pm": "Date/Ques/35_pm.json"
       }
     }
   ]
