@@ -1770,7 +1770,6 @@ html[data-theme="dark"] .latex-backslash-note{background:#172554;color:#dbeafe;b
 .combo-items.compact .combo-item{padding:6px 10px;font-size:15px;border-radius:8px}
 .combo-item[role=button]{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .combo-item[role=button]:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.combo-letter{flex:0 0 auto;width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;font-weight:800;font-size:15px;line-height:1}
 .combo-text{flex:1 1 auto;min-width:0}
 .combo-mark{flex:0 0 auto;font-size:20px;font-weight:900;margin-left:4px}
 .combo-item.mark-ok{border-color:var(--good);box-shadow:inset 4px 0 0 var(--good)}
@@ -1779,10 +1778,24 @@ html[data-theme="dark"] .latex-backslash-note{background:#172554;color:#dbeafe;b
 .combo-item.mark-ng .combo-mark{color:var(--bad)}
 .combo-item.mark-ng .combo-text{text-decoration:line-through;text-decoration-thickness:1px}
 .combo-item.is-correct{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,var(--card))}
-.combo-item.is-correct .combo-letter{background:var(--good)}
 .combo-item.is-wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--card))}
-.combo-item.is-wrong .combo-letter{background:var(--bad)}
-.combo-help{font-size:13px;color:var(--muted);margin:4px 0 0;white-space:normal}
+.combo-row{list-style:none}
+.combo-row.elim-wrap .combo-item{flex:1 1 auto;min-width:0}
+.combo-letter{flex:0 0 auto;min-width:1.4em;font-weight:800;color:var(--ink)}
+.combo-item.is-correct .combo-letter{color:var(--good)}
+.combo-item.is-wrong .combo-letter{color:var(--bad)}
+.combo-item.elim-mark-x{opacity:.55}
+.combo-item.elim-mark-x .combo-text{text-decoration:line-through;text-decoration-thickness:1px}
+.combo-item.elim-mark-o{border-color:var(--good)}
+.combo-item.elim-mark-tri{border-color:#f59e0b}
+.combo-choice-letters b.cl{position:relative;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;line-height:1}
+.combo-choice-letters b.cl-mark-o{border:2.5px solid #16a34a;border-radius:50%;color:#166534}
+.combo-choice-letters b.cl-mark-tri{color:#92400e;padding-top:7px;background:no-repeat center/100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Cpath d='M17 2.5 L32 31 L2 31 Z' fill='none' stroke='%23d97706' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.combo-choice-letters b.cl-mark-x{color:#991b1b;background:no-repeat center/100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Cpath d='M5 5 L29 29 M29 5 L5 29' stroke='%23ef4444' stroke-width='2.5' stroke-linecap='round' opacity='.75'/%3E%3C/svg%3E")}
+html[data-theme="dark"] .combo-choice-letters b.cl-mark-o{border-color:#4ade80;color:#bbf7d0}
+html[data-theme="dark"] .combo-choice-letters b.cl-mark-tri{color:#fde68a}
+html[data-theme="dark"] .combo-choice-letters b.cl-mark-x{color:#fecaca}
+@media (max-width:640px){.combo-choice-letters{gap:2px}.combo-choice-letters b.cl{width:28px;height:28px}.combo-choice-letters b{font-size:18px}}
 #choices.combo-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:12px}
 #choices.combo-grid .combo-choice{margin:0;min-height:64px;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px 4px;border-radius:14px;touch-action:manipulation}
 .combo-choice .num{font-size:12px;opacity:.75;font-weight:700}
@@ -3313,23 +3326,21 @@ function comboLettersLabel(letters){return (letters||[]).join('・');}
 function comboChoiceLabel(q,n){return isComboQuestion(q)?comboLettersLabel(q.choiceCombos[Number(n)-1]):'';}
 function choiceWithComboLabel(q,n){const c=comboChoiceLabel(q,n);return c?`${n}（${c}）`:String(n);}
 function correctLabel(q){if(q.allCorrect)return '全員正解（採点除外）';return q.correct.length>1?q.correct.map(n=>choiceWithComboLabel(q,n)).join(' または '):choiceWithComboLabel(q,q.correct[0])}
-const comboItemMarks={};
-function comboMarkKey(q){return `${q.sourceExamId||state.examId||''}:${q.sourcePart||state.part||''}:${q.number}`;}
+function comboItemMark(q,label){return eliminationMark(q,label);}
 function comboItemsHtml(q,opts={}){
  if(!isComboQuestion(q))return '';
- const answered=opts.answered||null;const interactive=Boolean(opts.interactive)&&!answered;
- const marks=comboItemMarks[comboMarkKey(q)]||{};
+ const answered=opts.answered||null;const interactive=Boolean(opts.interactive);
  const correctSet=new Set((q.correct||[]).length===1?(q.choiceCombos[q.correct[0]-1]||[]):[]);
  const chosenSet=new Set(answered&&Number.isInteger(Number(answered.choice))?(q.choiceCombos[Number(answered.choice)-1]||[]):[]);
  const rows=q.items.map(it=>{
-  const m=marks[it.label]||'';
-  const cls=['combo-item'];if(m)cls.push('mark-'+(m==='○'?'ok':'ng'));
+  const cls=['combo-item'];
+  const m=interactive?comboItemMark(q,it.label):'';if(m)cls.push('elim-'+eliminationClass(m));
   if(answered&&!q.allCorrect){if(correctSet.has(it.label))cls.push('is-correct');else if(chosenSet.has(it.label))cls.push('is-wrong');}
-  const attrs=interactive?` role="button" tabindex="0" onclick="cycleComboItemMark('${it.label}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();cycleComboItemMark('${it.label}')}" title="タップで ○ → × → 空欄（消去法メモ）"`:'';
-  return `<li class="${cls.join(' ')}"${attrs}><span class="combo-letter">${escapeHtml(it.label)}</span><span class="combo-text math-content">${mathTextHtml(it.text)}</span>${m?`<span class="combo-mark">${m}</span>`:''}</li>`;
+  const item=`<div class="${cls.join(' ')}"><span class="combo-letter">${escapeHtml(it.label)}.</span><span class="combo-text math-content">${mathTextHtml(it.text)}</span></div>`;
+  if(!interactive)return `<li class="combo-row">${item}</li>`;
+  return `<li class="combo-row elim-wrap"><button type="button" class="elim-btn ${eliminationClass(m)}" title="消去法メモ：クリックで × → △ → ○ → 空欄" onclick="cycleElim('${it.label}',event)">${m||'・'}</button>${item}</li>`;
  }).join('');
- const help=interactive?'<p class="combo-help">記述をタップすると ○／× のメモを付けられます。× を含む組合せは薄く表示されます。</p>':'';
- return `<ol class="combo-items${opts.compact?' compact':''}">${rows}</ol>${help}`;
+ return `<ol class="combo-items${opts.compact?' compact':''}">${rows}</ol>`;
 }
 function hasItemNotes(q){return isComboQuestion(q)&&Array.isArray(q.itemNotes)&&q.itemNotes.length===q.items.length&&q.itemNotes.every(n=>n&&typeof n.note==='string'&&n.note);}
 function itemNotesTableHtml(q){
@@ -3340,14 +3351,8 @@ function itemNotesTableHtml(q){
 }
 function stemWithItemsHtml(q){return mathTextHtml(q?.stem||'')+comboItemsHtml(q,{compact:true});}
 function stemPlainText(q){return String(q?.stem||'')+(isComboQuestion(q)?'\n'+q.items.map(it=>`${it.label}．${it.text}`).join('\n'):'');}
-function cycleComboItemMark(label){
- const q=getCurrentQuestion();if(!q||state.answers?.[state.index])return;
- const key=comboMarkKey(q);const marks=comboItemMarks[key]||(comboItemMarks[key]={});
- marks[label]=marks[label]===undefined||marks[label]===''?'○':(marks[label]==='○'?'×':'');
- renderQuestion({keepWhiteboard:true});
-}
 function comboChoiceState(q,n){
- const marks=comboItemMarks[comboMarkKey(q)]||{};const letters=q.choiceCombos[n-1]||[];
+ const marks=state.eliminations?.[qRef(q)]||{};const letters=q.choiceCombos[n-1]||[];
  if(letters.some(l=>marks[l]==='×'))return 'dim';
  const okLetters=Object.keys(marks).filter(l=>marks[l]==='○');
  if(okLetters.length&&okLetters.every(l=>letters.includes(l)))return 'likely';
@@ -4856,14 +4861,14 @@ function renderQuestion(options={}){
  resetQuestionHintUi();
 
   const choices=$('choices');choices.innerHTML='';
- const combo=isComboQuestion(q);choices.classList.toggle('combo-grid',combo);if($('elimPill'))$('elimPill').classList.toggle('hidden',combo);
+ const combo=isComboQuestion(q);choices.classList.toggle('combo-grid',combo);if($('elimPill'))$('elimPill').classList.remove('hidden');
  q.choices.forEach((c,i)=>{
   if(combo){
    const n=i+1;const btn=document.createElement('button');btn.type='button';
    const st=answered?'':comboChoiceState(q,n);
    btn.className='choice combo-choice'+(st?' '+st:'');btn.onclick=()=>answer(n);
    btn.setAttribute('aria-label',`${n}番 ${comboLettersLabel(q.choiceCombos[i])}`);
-   btn.innerHTML=`<span class="num">${n}</span><span class="combo-choice-letters">${q.choiceCombos[i].map(l=>`<b>${escapeHtml(l)}</b>`).join('')}</span>`;
+   btn.innerHTML=`<span class="num">${n}</span><span class="combo-choice-letters">${q.choiceCombos[i].map(l=>{const m=comboItemMark(q,l);return `<b class="cl ${m?'cl-'+eliminationClass(m):''}">${escapeHtml(l)}</b>`;}).join('')}</span>`;
    if(answered){btn.disabled=true;if(q.correct.includes(n))btn.classList.add('correct');if(n===answered.choice&&!answered.correct)btn.classList.add('wrong')}
    choices.appendChild(btn);return;
   }
