@@ -1789,10 +1789,12 @@ html[data-theme="dark"] .latex-backslash-note{background:#172554;color:#dbeafe;b
 .combo-choice-letters{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
 .combo-choice-letters b{font-size:21px;font-weight:900;letter-spacing:.02em}
 .combo-choice.dim:not(:disabled){opacity:.38}
-.combo-choice.likely:not(:disabled){border-color:var(--good);box-shadow:0 0 0 2px color-mix(in srgb,var(--good) 35%,transparent)}
+.combo-choice.likely:not(:disabled){border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 35%,transparent)}
 @media (max-width:640px){#choices.combo-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#choices.combo-grid .combo-choice{min-height:60px}.combo-item{font-size:16px}}
 .combo-cell{white-space:nowrap;font-weight:800;letter-spacing:.02em}
 </style>
+<link rel="stylesheet" href="/assets/mobile.css?v=20260904" media="all">
+<link rel="stylesheet" href="/assets/header-stability.css?v=20260904" media="all">
 </head>
 <body>
 <header><div class="header-inner"><h1>臨床工学技士国家試験 過去問演習</h1><div class="top-actions"><span class="badge" id="userBadge">ログイン確認中</span><span class="badge" id="sourceBadge">サイト内確認中</span><span class="badge" id="partBadge">未開始</span><span class="badge" id="timerBadge">00:00</span><span class="badge" id="scoreBadge">0/0 正解</span><span class="badge" id="versionBadge">確認中</span><button class="ghost theme-toggle" id="themeToggle" onclick="toggleTheme()" type="button" aria-label="表示モードを切り替え">🌙 ダーク</button><span class="save-state" id="saveStateText"></span></div></div></header>
@@ -3702,7 +3704,7 @@ function randomKindIdsByKeyword(q){
    const c=String(text).split(word).length-1;
    if(c)score+=c;
    if(String(q?.range||'').includes(word))score+=3;
-   if(String(q?.stem||'').includes(word))score+=2;
+   if(stemPlainText(q).includes(word))score+=2;
   });
   return {id:k.id,score};
  }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
@@ -4766,7 +4768,7 @@ function devToggleLegacyJisFields(){
 function questionHint(q){
  const explicit=String(q?.hint||'').trim();
  if(explicit)return explicit;
- const stem=String(q?.stem||'');
+ const stem=stemPlainText(q);
  const range=String(q?.range||'');
  const text=`${stem} ${range}`;
  const quantities=(stem.match(/[-+]?\d+(?:\.\d+)?(?:\s*[×x]\s*10\^?-?\d+)?\s*(?:mA|A|μA|uA|V|mV|kV|Ω|kΩ|MΩ|F|μF|uF|nF|pF|H|mH|Hz|kHz|MHz|s|秒|ms|kg|g|mg|m|cm|mm|L|mL|Pa|kPa|mmHg|W|J|℃|°C|K|%)/g)||[]).slice(0,5);
@@ -7940,7 +7942,7 @@ function hasSubstitutionLike(s){
  return /代入|[0-9０-９].*[=＝].*[0-9０-９]|[A-Za-zΑ-ω]\s*[=＝].*[0-9０-９]|[0-9０-９].*(×|÷|\+|-|\/).*[0-9０-９]|→|⇒/.test(t);
 }
 function isFormulaQuestion(q){
- const all=[q.stem,q.range,q.tip,...(q.choices||[]),...(q.choiceNotes||[])].join(' ');
+ const all=[stemPlainText(q),q.range,q.tip,...(q.choices||[]),...(q.choiceNotes||[])].join(' ');
  const numericChoices=(q.choices||[]).filter(c=>hasNumberLike(c)||hasUnitLike(c)).length;
  return hasCalculationKeyword(all)||numericChoices>=2||(/計算|公式|物理|電気|電子|基礎工学|基礎ME/.test(String(q.range||''))&&hasNumberLike(all));
 }
