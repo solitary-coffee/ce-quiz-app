@@ -1,4 +1,7 @@
+import { authLimited, recordAuthFailure, tooManyAttempts, timingSafeEqualText } from '../_shared/auth-limit.js';
+
 const MIN_PASSWORD_LENGTH = 8;
+const AUTH_LIMITS = { ip: 10, id: 20 };
 
 function safeLoginId(v) {
   const id = String(v || '').trim().toLowerCase();
@@ -145,10 +148,14 @@ async function handlePost(context) {
   if (password.toLowerCase().includes(loginId)) return json({ error: 'パスワードにログインIDを含めないでください。' }, { status: 400 });
 
   const accountKey = `account:${loginId}`;
+  if (await authLimited(kv, 'user', context.request, loginId, AUTH_LIMITS)) return tooManyAttempts(json);
   const existing = await kv.get(accountKey, 'json');
 
   if (action === 'register') {
-    if (existing) return json({ error: 'このログインIDはすでに使われています。' }, { status: 409 });
+    if (existing) {
+      await recordAuthFailure(kv, 'user', context.request, loginId);
+      return json({ error: 'このログインIDはすでに使われています。' }, { status: 409 });
+    }
     const passRecord = await makePasswordRecord(context.env, loginId, password);
     const account = {
       loginId,
@@ -162,9 +169,15 @@ async function handlePost(context) {
   }
 
   if (action === 'login') {
-    if (!existing) return json({ error: 'ログインIDまたはパスワードが違います。' }, { status: 401 });
+    if (!existing) {
+      await recordAuthFailure(kv, 'user', context.request, loginId);
+      return json({ error: 'ログインIDまたはパスワードが違います。' }, { status: 401 });
+    }
     const verified = await verifyPassword(context.env, loginId, password, existing);
-    if (!verified.ok) return json({ error: 'ログインIDまたはパスワードが違います。' }, { status: 401 });
+    if (!verified.ok) {
+      await recordAuthFailure(kv, 'user', context.request, loginId);
+      return json({ error: 'ログインIDまたはパスワードが違います。' }, { status: 401 });
+    }
 
     // 旧形式はログイン成功時にv3へ自動更新
     if (verified.legacy || existing.passwordVersion !== 3) {
@@ -203,13 +216,15 @@ export async function onRequestPost(context) {
   try {
     return await handlePost(context);
   } catch (e) {
-    return json({ error: `認証APIでエラーが発生しました: ${e && e.message ? e.message : String(e)}` }, { status: 500 });
+    console.error('認証API', e);
+    return json({ error: '認証APIでエラーが発生しました。時間をおいて再度お試しください。' }, { status: 500 });
   }
 }
 export async function onRequestGet(context) {
   try {
     return await handleGet(context);
   } catch (e) {
-    return json({ authenticated: false, error: `認証APIでエラーが発生しました: ${e && e.message ? e.message : String(e)}` }, { status: 200 });
+    console.error('認証API', e);
+    return json({ authenticated: false, error: '認証APIでエラーが発生しました。時間をおいて再度お試しください。' }, { status: 200 });
   }
 }
