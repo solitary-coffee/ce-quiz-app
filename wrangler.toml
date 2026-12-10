@@ -17,11 +17,20 @@ GITHUB_BRANCH = "main"
 GITHUB_ROOT = "public"
 GITHUB_PR_BRANCH_PREFIX = "ce/dev-batch"
 
-# 国試版専用の KV を作成してから id を入れ、コメントを外す（ME2 の id は絶対に使わない）。
-# Dashboard の Pages > Settings > Bindings で設定する場合はこのままでよい。
-# 変数名は ME2_PROGRESS のまま（コードを ME2 と共通に保つため）。中身は別の名前空間にする。
-# [[kv_namespaces]]
-# binding = "ME2_PROGRESS"
-# id = "<国試版専用の KV id>"
+# 進捗・アカウント：国試版専用の名前空間 CE_PROGRESS（ME2 とは別）。変数名はコードを ME2 と共通に保つため ME2_PROGRESS。
+[[kv_namespaces]]
+binding = "ME2_PROGRESS"
+id = "95ac8924673a45a8b7de2db7e3abfc86"
+
+# 全サイト共通の公開停止/再開スイッチ（ME2 と同じ名前空間）。
+[[kv_namespaces]]
+binding = "DPI_MAINTENANCE_KV"
+id = "2dbad207714d49a5b03f9fc4ceb7b293"
+
+# 全サイト共通の IP ブロック一覧（読み取りのみで使う）。
+[[d1_databases]]
+binding = "IP_BLOCK_DB"
+database_name = "dpi-newsletter"
+database_id = "8c0bbd9c-e3ac-4298-baa4-e98439882d3b"
 
 # GITHUB_TOKEN・開発者パスワード・AUTH_PEPPER は Secret として Dashboard で設定する（ここへ書かない）。
