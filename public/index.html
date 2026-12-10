@@ -95,6 +95,7 @@ window.MathJax = {
 };
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"
+        integrity="sha384-Wuix6BuhrWbjDBs24bXrjf4ZQ5aFeFWBuKkFekO2t8xFU0iNaLQfp2K6/1Nxveei"
         crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
 <style>
@@ -3456,7 +3457,7 @@ function guestHeaders(){
  if(!g||!g.id||!g.token) return {};
  return {'X-ME2-Guest-Id':g.id,'X-ME2-Guest-Token':g.token,'X-ME2-Guest-Name':g.name||'ゲスト'};
 }
-function saveLocal(k,v){localStorage.setItem(k,JSON.stringify(v))}function loadLocal(k,f=null){try{return JSON.parse(localStorage.getItem(k)||'null')??f}catch(e){return f}}
+function saveLocal(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){if(!window.__saveLocalWarned){window.__saveLocalWarned=true;console.warn('この端末に保存できませんでした（容量不足やプライベートモードの可能性）',e)}}}function loadLocal(k,f=null){try{return JSON.parse(localStorage.getItem(k)||'null')??f}catch(e){return f}}
 const stateKey=(examId,part)=>`me2_state_${examId}_${part}`; const historyKey=(examId,part)=>`me2_history_${examId}_${part}`;
 const cloudStateTimers={}, cloudStateLast={};
 async function apiProgress(method, payload=null){
