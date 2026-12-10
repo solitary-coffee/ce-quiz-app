@@ -1795,6 +1795,17 @@ html[data-theme="dark"] .latex-backslash-note{background:#172554;color:#dbeafe;b
 </style>
 <link rel="stylesheet" href="/assets/mobile.css?v=20260904" media="all">
 <link rel="stylesheet" href="/assets/header-stability.css?v=20260904" media="all">
+<style id="ce-explain-mobile">
+/* 国試版：スマホでは解説表を縦に並べる（番号・選択肢・判定の行の下に解説） */
+@media (max-width:600px){
+#result .explain-table{display:block;overflow:visible}
+#result .explain-table thead{display:none}
+#result .explain-table tbody{display:block}
+#result .explain-table tr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:start;border-top:1px solid var(--line);padding:10px 2px}
+#result .explain-table th,#result .explain-table td{border:0;padding:0;min-width:0}
+#result .explain-table tr>:last-child{grid-column:1/-1;line-height:1.75}
+}
+</style>
 </head>
 <body>
 <header><div class="header-inner"><h1>臨床工学技士国家試験 過去問演習</h1><div class="top-actions"><span class="badge" id="userBadge">ログイン確認中</span><span class="badge" id="sourceBadge">サイト内確認中</span><span class="badge" id="partBadge">未開始</span><span class="badge" id="timerBadge">00:00</span><span class="badge" id="scoreBadge">0/0 正解</span><span class="badge" id="versionBadge">確認中</span><button class="ghost theme-toggle" id="themeToggle" onclick="toggleTheme()" type="button" aria-label="表示モードを切り替え">🌙 ダーク</button><span class="save-state" id="saveStateText"></span></div></div></header>
