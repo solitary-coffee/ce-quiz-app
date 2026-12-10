@@ -1797,13 +1797,18 @@ html[data-theme="dark"] .latex-backslash-note{background:#172554;color:#dbeafe;b
 <link rel="stylesheet" href="/assets/header-stability.css?v=20260904" media="all">
 <style id="ce-explain-mobile">
 /* 国試版：スマホでは解説表を縦に並べる（番号・選択肢・判定の行の下に解説） */
+.combo-note-table td:nth-child(3){white-space:nowrap}.combo-note-table .item-verdict{display:block;font-weight:700}.combo-note-table .item-in-answer{display:block;font-size:12px;margin-top:2px}
+.combo-note-table .item-ok .item-verdict{color:#15803d}
+.combo-note-table .item-ng .item-verdict{color:#b91c1c}
+html[data-theme="dark"] .combo-note-table .item-ok .item-verdict{color:#4ade80}
+html[data-theme="dark"] .combo-note-table .item-ng .item-verdict{color:#f87171}
 @media (max-width:600px){
-#result .explain-table{display:block;overflow:visible}
-#result .explain-table thead{display:none}
-#result .explain-table tbody{display:block}
-#result .explain-table tr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:start;border-top:1px solid var(--line);padding:10px 2px}
-#result .explain-table th,#result .explain-table td{border:0;padding:0;min-width:0}
-#result .explain-table tr>:last-child{grid-column:1/-1;line-height:1.75}
+html body .explain-table{display:block;overflow:visible}
+html body .explain-table thead{display:none}
+html body .explain-table tbody{display:block}
+html body .explain-table tr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:start;border-top:1px solid var(--line);padding:10px 2px}
+html body .explain-table th,html body .explain-table td{border:0;padding:0;min-width:0;background:transparent}
+html body .explain-table tr>:last-child{grid-column:1/-1;line-height:1.75}
 }
 </style>
 </head>
@@ -2331,6 +2336,7 @@ const EXPLANATION_DEFINITION=String.raw`# 臨床工学技士国家試験 AI解�
 - 正答の組合せの choiceNote は「正答。」で始め、含まれる各記述が条件に合う理由を記号付きで書く。
 - 誤答の組合せの choiceNote は「誤りポイント：」で始め、含まれてしまっている誤りの記述、または欠けている正しい記述を記号で示し、その理由を書く。
 - 記述の全文を繰り返さず、記号（a〜e）と要点で書く。
+- サイトの解説表は記述 a〜e ごとに表示する。itemNotes を items と同じ順・同じ数で作り、各要素は {label, ok, note}。ok は記述の内容が正しい（問いの条件に当てはまる）なら true。note は「正しい。」または「誤り。」で始め、理由を1〜2文で書き、誤りの記述は「正しくは〜」で正しい内容を示す。
 
 ## 4. センサ・トランスデューサ・計測機器
 - 何を測定するかを書く。
@@ -3325,6 +3331,13 @@ function comboItemsHtml(q,opts={}){
  const help=interactive?'<p class="combo-help">記述をタップすると ○／× のメモを付けられます。× を含む組合せは薄く表示されます。</p>':'';
  return `<ol class="combo-items${opts.compact?' compact':''}">${rows}</ol>${help}`;
 }
+function hasItemNotes(q){return isComboQuestion(q)&&Array.isArray(q.itemNotes)&&q.itemNotes.length===q.items.length&&q.itemNotes.every(n=>n&&typeof n.note==='string'&&n.note);}
+function itemNotesTableHtml(q){
+ const inAns=new Set(q.allCorrect?[]:(q.correct||[]).flatMap(n=>q.choiceCombos[Number(n)-1]||[]));
+ const rows=q.items.map((it,i)=>{const n=q.itemNotes[i]||{};const ok=n.ok===true;const m=String(n.note).match(/^([^。]{1,14})。/);const verdict=m?m[1]:(ok?'正しい':'誤り');const body=m?String(n.note).slice(m[0].length):String(n.note);
+  return `<tr class="combo-note-row ${ok?'item-ok':'item-ng'}"><th>${escapeHtml(it.label)}</th><td class="math-content">${mathTextHtml(it.text)}</td><td><span class="item-verdict">${ok?'○':'×'} ${escapeHtml(verdict)}</span>${inAns.has(it.label)?'<span class="item-in-answer">✅ 正答に含む</span>':''}</td><td class="math-content">${mathTextHtml(body)}</td></tr>`;}).join('');
+ return `<table class="explain-table combo-note-table"><thead><tr><th>記号</th><th>記述</th><th>判定</th><th>解説</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
 function stemWithItemsHtml(q){return mathTextHtml(q?.stem||'')+comboItemsHtml(q,{compact:true});}
 function stemPlainText(q){return String(q?.stem||'')+(isComboQuestion(q)?'\n'+q.items.map(it=>`${it.label}．${it.text}`).join('\n'):'');}
 function cycleComboItemMark(label){
@@ -4159,7 +4172,7 @@ function answerQuestionHtml(q){
  }).join('');
  return `<details class="answer-card math-content" data-answer-field="${escapeHtml(fieldId)}">
   <summary>
-   <span><b>第${q.number}問</b>　${stemWithItemsHtml(q)}</span>
+   <span><b>第${q.number}問</b>　${mathTextHtml(q.stem||'')}</span>
    <span class="answer-summary-chips">
     <span class="answer-chip answer-field-tag">分野：${escapeHtml(fieldLabel)}</span>
     <span class="answer-chip correct">正答：${escapeHtml(correct)}</span>
@@ -4169,7 +4182,7 @@ function answerQuestionHtml(q){
   <div class="math-content"><b>問題：</b>${stemWithItemsHtml(q)}</div>${annotation}
   <p><b>正答：</b>${escapeHtml(correct)}</p>
   <p class="math-content"><b>要点解説：</b>${mathTextHtml(q.tip||'正答表に基づいて判定します。')}</p>${img}
-  <table class="explain-table"><thead><tr><th>番号</th><th>選択肢</th><th>判定</th><th>解説ポイント</th></tr></thead><tbody>${rows}</tbody></table>
+  ${hasItemNotes(q)?itemNotesTableHtml(q):`<table class="explain-table"><thead><tr><th>番号</th><th>選択肢</th><th>判定</th><th>解説ポイント</th></tr></thead><tbody>${rows}</tbody></table>`}
  </details>`;
 }
 function backToPartOrMenu(){
@@ -4213,6 +4226,7 @@ function bookmarkFromQuestion(q){
   stem:q.stem||'',
   items:q.items||undefined,
   choiceCombos:q.choiceCombos||undefined,
+  itemNotes:q.itemNotes||undefined,
   annotation:questionAnnotation(q),
   hint:String(q.hint||''),
   choices:q.choices||[],
@@ -4255,7 +4269,7 @@ function bookmarkHtml(b){
   <div><b>問題：</b>${stemWithItemsHtml(b)}</div>${questionAnnotationHtml(q)}
   <p><b>正答：</b>${escapeHtml((b.correct||[]).join(' または '))}</p>
   <p><b>要点解説：</b>${mathTextHtml(b.tip||'')}</p>${img}
-  <details><summary>選択肢解説を見る</summary><table class="explain-table"><thead><tr><th>番号</th><th>選択肢</th><th>判定</th><th>解説</th></tr></thead><tbody>${rows}</tbody></table></details>
+  <details><summary>${hasItemNotes(q)?'記述ごとの解説を見る':'選択肢解説を見る'}</summary>${hasItemNotes(q)?itemNotesTableHtml(q):`<table class="explain-table"><thead><tr><th>番号</th><th>選択肢</th><th>判定</th><th>解説</th></tr></thead><tbody>${rows}</tbody></table>`}</details>
   <div class="row" style="margin-top:10px"><button class="danger" onclick="deleteBookmark('${escapeHtml(b.id)}')">見返しから削除</button></div>
  </div>`;
 }
@@ -4895,7 +4909,7 @@ function showExplanation(q,choice,correct,scroll=true){
  res.style.display='block';res.className='result '+(correct?'good':'bad');
  const rows=q.choices.map((c,i)=>{const n=i+1,isC=q.correct.includes(n),note=(q.choiceNotes&&q.choiceNotes[i])?q.choiceNotes[i]:(isC?'この選択肢が正答です。':'誤りポイント：正答は '+correctLabel(q)+' です。');return `<tr><th>${n}</th><td class="math-content">${isComboQuestion(q)?`<span class="combo-cell">${escapeHtml(comboChoiceLabel(q,n))}</span>`:mathTextHtml(c)}</td><td>${isC?'✅ 正答':'×'}</td><td class="math-content">${mathTextHtml(note)}</td></tr>`;}).join('');
  const img=(q.hasFigure&&q.image)?`<details><summary>図・表を再表示</summary><img class="source-img" src="${escapeHtml(assetUrl(q.image))}" /></details>`:'';
- res.innerHTML=`<h3>${correct?'正解！':'不正解'}</h3><p><b>あなたの回答：</b>${escapeHtml(choiceWithComboLabel(q,choice))}　<b>正答：</b>${escapeHtml(correctLabel(q))}　<b>現在の正答率：</b>${rate}%</p><p><b>範囲：</b>${escapeHtml(q.range||'未設定')}</p><div class="whiteboard-open-result"><button class="ghost" type="button" onclick="openWhiteboard()">計算メモを確認する</button></div>${standardWarningHtml(q)}<p class="math-content"><b>要点解説：</b>${mathTextHtml(q.tip||'正答表に基づいて判定します。')}</p><table class="explain-table"><thead><tr><th>番号</th><th>選択肢</th><th>判定</th><th>どこが違う？ / 解説ポイント</th></tr></thead><tbody>${rows}</tbody></table>${img}`;
+ res.innerHTML=`<h3>${correct?'正解！':'不正解'}</h3><p><b>あなたの回答：</b>${escapeHtml(choiceWithComboLabel(q,choice))}　<b>正答：</b>${escapeHtml(correctLabel(q))}　<b>現在の正答率：</b>${rate}%</p><p><b>範囲：</b>${escapeHtml(q.range||'未設定')}</p><div class="whiteboard-open-result"><button class="ghost" type="button" onclick="openWhiteboard()">計算メモを確認する</button></div>${standardWarningHtml(q)}<p class="math-content"><b>要点解説：</b>${mathTextHtml(q.tip||'正答表に基づいて判定します。')}</p>${hasItemNotes(q)?itemNotesTableHtml(q):`<table class="explain-table"><thead><tr><th>番号</th><th>選択肢</th><th>判定</th><th>どこが違う？ / 解説ポイント</th></tr></thead><tbody>${rows}</tbody></table>`}${img}`;
  typesetMath(res);
 }
 function prevQuestion(){if(state.index<=0)return;state.index--;saveState();renderQuestion()}
@@ -4966,8 +4980,9 @@ function resultReviewItemHtml(item){
  const correctTexts=(q.correct||[]).map(n=>`${n}. ${q.choices?.[Number(n)-1]||''}`).join(' / ');
  const notes=(q.choiceNotes||[]).map((note,i)=>`<li class="math-content"><b>${i+1}：</b>${mathTextHtml(note||'')}</li>`).join('');
  return `<details class="result-review-item ${correct?'is-correct':'is-wrong'} math-content">
-  <summary><span>${correct?'✅':'❌'} ${escapeHtml(partName(sourcePart))} 第${escapeHtml(q.number)}問　${stemWithItemsHtml(q)}</span><span>${correct?'正解':'不正解'}</span></summary>
+  <summary><span>${correct?'✅':'❌'} ${escapeHtml(partName(sourcePart))} 第${escapeHtml(q.number)}問　${mathTextHtml(q.stem||'')}</span><span>${correct?'正解':'不正解'}</span></summary>
   <div class="result-review-body">
+   ${isComboQuestion(q)?`<div class="math-content">${comboItemsHtml(q,{compact:true})}</div>`:''}
    <p><b>範囲：</b>${escapeHtml(q.range||'未設定')}</p>
    <div class="result-answer-grid">
     <div class="result-answer-box"><b>あなたの回答</b><br><span class="math-content">${escapeHtml(answer.choice)}. ${mathTextHtml(selectedText)}</span></div>
@@ -4976,7 +4991,7 @@ function resultReviewItemHtml(item){
    <p class="math-content"><b>ヒント：</b>${mathTextHtml(questionHint(q))}</p>
    <p class="math-content"><b>要点解説：</b>${mathTextHtml(q.tip||'')}</p>
    ${image}
-   <details><summary>各選択肢の解説を見る</summary><ol>${notes}</ol></details>
+   ${hasItemNotes(q)?`<details><summary>記述ごとの解説を見る</summary>${itemNotesTableHtml(q)}</details>`:`<details><summary>各選択肢の解説を見る</summary><ol>${notes}</ol></details>`}
   </div>
  </details>`;
 }
